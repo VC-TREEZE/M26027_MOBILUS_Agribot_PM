@@ -15,3 +15,6 @@ desktop.ini
 # ===== Teams·OneDrive 바로가기 (받지 않음) =====
 *.url
 *.lnk
+
+# ===== Teams 백업 받은 원본 (Git · Drive 제외) =====
+/_teams_backup/
