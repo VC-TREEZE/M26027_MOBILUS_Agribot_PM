@@ -1,0 +1,17 @@
+# VC 공통: Git에 넣지 않는 데이터는 artifacts/ 에 두고 Google Drive github_gdrive/<리포>/artifacts/ 에 같은 경로로 올린다.
+artifacts/
+
+# ===== Office temp files =====
+~$*
+.~lock.*#
+
+# ===== OS / IDE =====
+Thumbs.db
+desktop.ini
+.DS_Store
+.vscode/
+.idea/
+
+# ===== Teams·OneDrive 바로가기 (받지 않음) =====
+*.url
+*.lnk
