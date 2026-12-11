@@ -164,4 +164,8 @@ history.md "Teams 전체 목록"과 **Teams 경로 + 파일명**으로 맞춘다
 
 | Teams 폴더 | 분류 폴더 | Git md | 정한 날 |
 | --- | --- | --- | --- |
-| (아직 없음) | | | |
+| 0000_고객 요구사항 및 계약/0100_고객요구사항 | `artifacts/requirements/` | [docs/requirements.md](../requirements.md) | 2026-12-11 |
+| 0000_고객 요구사항 및 계약/0200_계약 및 행정 | `artifacts/contract/` | [docs/contract.md](../contract.md) | 2026-12-11 |
+| 1000_프로젝트 관리/1100_관리 계획 | `artifacts/plan/` | [docs/plan.md](../plan.md) | 2026-12-11 |
+| 1000_프로젝트 관리/1200_회의록 | `artifacts/meetings/` | [docs/meetings.md](../meetings.md) | 2026-12-11 |
+| 3000_구매 관리/3100_구매 | `artifacts/purchase/` | [docs/purchase.md](../purchase.md) | 2026-12-11 |
